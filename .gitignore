@@ -1,0 +1,27 @@
+# Python 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 测试与覆盖率报告
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 运行时截图临时文件（正式截图放 docs/images/）
+*.tmp
