@@ -183,12 +183,13 @@ Copyright (c) 2026 K-Means Visualization Team（闫星桥、李尚融、王喻�
 
 ### 分支与 Pull Request 记录
 
-**在 GitHub 上真实走过 Pull Request 流程的有 2 个 PR**（可在仓库 `Pull requests` 页面查看）：
+**在 GitHub 上真实走过 Pull Request 流程的有 3 个 PR**（可在仓库 `Pull requests` 页面查看）：
 
 | PR | 来源分支 → 目标分支 | 负责人 | 主要内容 | 状态 |
 | :--- | :--- | :--- | :--- | :--- |
 | #1 | `tale19935/docs/ai-log`（张轩语 fork）→ `main` | 张轩语 | 修复命令行演示（ASCII 进度条 + argparse 参数校验）、补充 AI 过程记录与高清配图、新增课堂演示提纲 | 已合并（合并提交 `17115ab`） |
-| #2 | `docs/submission-polish` → `main` | 闫星桥 | 补齐 `LICENSE`、README 记录对齐真实提交、刷新成员归档副本与提交说明 | 已合并 |
+| #2 | `docs/submission-polish` → `main` | 闫星桥 | 补齐 `LICENSE`、README 记录对齐真实提交、刷新成员归档副本与提交说明 | 已合并（合并提交 `f122ac1`） |
+| #3 | `chore/add-grading-sheet` → `main` | 闫星桥 | 新增《项目组内评分表.xlsx》，同步 README / SUBMISSION 文件清单 | 已合并（合并提交 `92f5672`） |
 
 **5 个成员分支的合并方式**：`docs/feature-proposal`、`feature/core-algorithm`、`feature/ui`、`docs/readme`、`docs/ai-log` 五个成员分支由组长在本地以 `--no-ff` 合并提交（提交信息写作 `Merge pull request #N from <branch>`）合入 `main`，对应历史节点见下方哈希表。这 5 次合并没有生成 GitHub 的 PR 页面，**PR 页面记录以上表 #1、#2 为准**。
 
