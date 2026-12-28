@@ -6,7 +6,7 @@
 
 ![程序界面](docs/images/app_screenshot.png)
 
-> 上图为界面示意图。运行程序后可将真实截图替换 `docs/images/app_screenshot.png`。
+> 上图为实际运行截图（Windows、K=3、随机种子 7、运行至收敛，SSE=17986.28）。命令行演示默认使用独立的初始化种子 42，结果见下方「命令行演示效果」；完整说明见 [`docs/课堂演示提纲.md`](docs/课堂演示提纲.md)。
 
 > **代码托管仓库**：<https://github.com/yanxingqiao/16>（远程 `origin`，默认分支 `main`，所有分支与 PR 记录均可在仓库中查看）
 
@@ -98,6 +98,8 @@ K-Means 聚类迭代过程演示（36 个样本, K=3, 初始化=kmeans++）
 ========================================================================
 ```
 
+> 更多演示参数（K、初始化策略、随机种子、收敛阈值、停顿时间等）可运行 `python src/demo.py --help` 查看。
+
 ---
 
 ## 项目结构
@@ -105,8 +107,11 @@ K-Means 聚类迭代过程演示（36 个样本, K=3, 初始化=kmeans++）
 ```text
 kmeans-visualizer/
 ├── README.md                          # 本文件：项目主页
+├── SUBMISSION.md                      # 提交说明与交付清单（任务书第 7 节对照表）
 ├── Project_Requirements_and_Design.md # 需求与设计文档（含审核修改记录）
 ├── AI_Prompts_Log.md                  # AI 结对编程过程记录
+├── 组员任务与所需文件对应关系.xlsx      # 全组统筹映射表（组长维护）
+├── LICENSE                            # MIT 开源协议全文
 ├── .gitignore                         # Git 忽略规则
 ├── src/
 │   ├── core.py                        # 核心计算逻辑（算法层，与界面解耦）
@@ -116,9 +121,13 @@ kmeans-visualizer/
 ├── tests/
 │   └── test_core.py                   # 核心逻辑单元测试（16 个用例）
 └── docs/
+    ├── 课堂演示提纲.md                 # 演示流程、参数对比与常见提问
     └── images/
         ├── kmeans_flowchart.png       # 算法流程图
-        └── app_screenshot.png         # 界面示意图
+        └── app_screenshot.png         # 程序实际运行截图
+└── 闫星桥/ 李尚融/ 王喻鑫/ 斯建东/ 张轩语/
+    ├── 个人任务说明.md                 # 本人的任务、交付文件与对应分支
+    └── 本人交付文件的归档副本（与根目录同名文件保持一致，便于按成员核对贡献）
 ```
 
 ---
@@ -155,7 +164,7 @@ kmeans-visualizer/
 
 ## 开源协议
 
-本项目采用 **MIT License** 开源协议，允许自由使用、复制、修改与分发，需保留版权声明。
+本项目采用 **MIT License** 开源协议，允许自由使用、复制、修改与分发，需保留版权声明。协议全文见仓库根目录 [`LICENSE`](LICENSE)。
 
 Copyright (c) 2026 K-Means Visualization Team（闫星桥、李尚融、王喻鑫、斯建东、张轩语）
 
@@ -173,13 +182,14 @@ Copyright (c) 2026 K-Means Visualization Team（闫星桥、李尚融、王喻�
 
 ### 分支与 Pull Request 记录
 
-| PR | 来源分支 → 目标分支 | 负责人 | 主要内容 | 合并方式 |
+**在 GitHub 上真实走过 Pull Request 流程的有 2 个 PR**（可在仓库 `Pull requests` 页面查看）：
+
+| PR | 来源分支 → 目标分支 | 负责人 | 主要内容 | 状态 |
 | :--- | :--- | :--- | :--- | :--- |
-| #1 | `docs/feature-proposal` → `main` | 李尚融 | 需求与设计文档（含审核修订 v1.2） | `--no-ff` 合并提交 |
-| #2 | `feature/core-algorithm` → `main` | 王喻鑫 | 核心算法层与 16 个单元测试 | `--no-ff` 合并提交 |
-| #3 | `feature/ui` → `main` | 斯建东 | Tkinter 界面、交互控制与程序入口 | `--no-ff` 合并提交 |
-| #4 | `docs/readme` → `main` | 闫星桥 | README 整合、仓库链接、Git 工作流说明 | `--no-ff` 合并提交 |
-| #5 | `docs/ai-log` → `main` | 张轩语 | AI 过程记录、命令行演示与配图 | `--no-ff` 合并提交（含冲突解决） |
+| #1 | `tale19935/docs/ai-log`（张轩语 fork）→ `main` | 张轩语 | 修复命令行演示（ASCII 进度条 + argparse 参数校验）、补充 AI 过程记录与高清配图、新增课堂演示提纲 | 已合并（合并提交 `17115ab`） |
+| #2 | `docs/submission-polish` → `main` | 闫星桥 | 补齐 `LICENSE`、README 记录对齐真实提交、刷新成员归档副本与提交说明 | 已合并 |
+
+**5 个成员分支的合并方式**：`docs/feature-proposal`、`feature/core-algorithm`、`feature/ui`、`docs/readme`、`docs/ai-log` 五个成员分支由组长在本地以 `--no-ff` 合并提交（提交信息写作 `Merge pull request #N from <branch>`）合入 `main`，对应历史节点见下方哈希表。这 5 次合并没有生成 GitHub 的 PR 页面，**PR 页面记录以上表 #1、#2 为准**。
 
 > 提交记录可用 `git log --graph --oneline --all --decorate` 查看；每位成员在各自分支上均保留独立 `commit`。
 
@@ -188,11 +198,16 @@ Copyright (c) 2026 K-Means Visualization Team（闫星桥、李尚融、王喻�
 | 提交 | 说明 |
 | :--- | :--- |
 | `afb81db` | 初始化仓库，添加 README 与 .gitignore（组长） |
-| `f1f733e` / `b98847e` | 需求设计文档提交 / PR #1 合并 |
-| `38d22e8` / `90ee2d2` | 核心算法与测试提交 / PR #2 合并 |
-| `03d5feb` / `db70907` | 界面层提交 / PR #3 合并 |
-| `ca71446` / `278e13e` | README 整合提交 / PR #4 合并 |
-| `d80163b` / `6fb6ed4` | AI 记录与演示材料提交 / PR #5 合并（含冲突解决） |
+| `f1f733e` / `b98847e` | 需求设计文档提交 / 合并 `docs/feature-proposal` |
+| `38d22e8` / `90ee2d2` | 核心算法与测试提交 / 合并 `feature/core-algorithm` |
+| `03d5feb` / `db70907` | 界面层提交 / 合并 `feature/ui` |
+| `ca71446` / `278e13e` | README 整合提交 / 合并 `docs/readme` |
+| `d80163b` / `6fb6ed4` | AI 记录与演示材料提交 / 合并 `docs/ai-log`（含冲突解决） |
+| `55a27d2` / `ae72dda` | 组长归档副本 `.gitignore` / README 补充哈希记录 |
+| `033ece6` / `17115ab` | 命令行演示修复与材料补充 / PR #1 合并 |
+| `dfed4d5` | 新增提交说明与交付清单 `SUBMISSION.md` |
+
+> PR #2 及其后的收尾提交哈希请见仓库首页 `Commits`。
 
 ### 合并冲突解决记录
 

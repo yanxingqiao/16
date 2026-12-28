@@ -11,9 +11,9 @@
 | 项目 | 内容 |
 | :--- | :--- |
 | 仓库地址 | <https://github.com/yanxingqiao/16> |
-| 默认分支 | `main`（最新提交 `17115ab`） |
+| 默认分支 | `main`（历史节点：`afb81db` 初始化 → 5 次成员分支合并 → `033ece6`/`17115ab` PR #1 合并 → `dfed4d5` 提交说明；最新提交见仓库首页 `Commits`） |
 | 分支（6 个） | `main`、`docs/feature-proposal`、`feature/core-algorithm`、`feature/ui`、`docs/readme`、`docs/ai-log` |
-| Pull Request | PR #1「fix: 修复命令行演示并完善 AI 记录与演示材料」—— **已 Merged**（2026-12-28，合并提交 `17115ab`） |
+| Pull Request | PR #1「fix: 修复命令行演示并完善 AI 记录与演示材料」（`tale19935/docs/ai-log` → `main`）**已 Merged**，合并提交 `17115ab`；PR #2「补 LICENSE、README 记录与归档副本同步」（`docs/submission-polish` → `main`）**已 Merged** |
 | 协作记录 | 成员分支隔离开发 + `--no-ff` 合并提交 + 一次人为制造并手动解决的 `README.md` 合并冲突，完整保留在提交历史中 |
 
 查看完整历史：`git log --graph --oneline --all --decorate`
@@ -55,6 +55,7 @@ kmeans-visualizer/
 ├── Project_Requirements_and_Design.md  # 需求与设计文档（含审核修改记录）
 ├── AI_Prompts_Log.md                   # AI 结对编程与 Vibe Coding 过程记录
 ├── .gitignore                          # Git 忽略规则
+├── LICENSE                             # MIT 开源协议全文
 ├── 组员任务与所需文件对应关系.xlsx      # 全组统筹映射表（组长维护）
 ├── src/
 │   ├── core.py                         # 核心计算逻辑（算法层，与界面解耦）
