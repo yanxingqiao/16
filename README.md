@@ -111,6 +111,7 @@ kmeans-visualizer/
 ├── Project_Requirements_and_Design.md # 需求与设计文档（含审核修改记录）
 ├── AI_Prompts_Log.md                  # AI 结对编程过程记录
 ├── 组员任务与所需文件对应关系.xlsx      # 全组统筹映射表（组长维护）
+├── 项目组内评分表.xlsx                  # 组内互评评分表（组长汇总，含 5 人各项得分）
 ├── LICENSE                            # MIT 开源协议全文
 ├── .gitignore                         # Git 忽略规则
 ├── src/
