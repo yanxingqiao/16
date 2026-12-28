@@ -6,7 +6,7 @@
 
 ![程序界面](docs/images/app_screenshot.png)
 
-> 上图为界面示意图。运行程序后可将真实截图替换 `docs/images/app_screenshot.png`。
+> 上图为实际运行截图（Windows、K=3、随机种子 7、运行至收敛，SSE=17986.28）。命令行演示默认使用独立的初始化种子 42，结果见下方「命令行演示效果」；完整说明见 [`docs/课堂演示提纲.md`](docs/课堂演示提纲.md)。
 
 > **代码托管仓库**：<https://github.com/yanxingqiao/16>（远程 `origin`，默认分支 `main`，所有分支与 PR 记录均可在仓库中查看）
 
@@ -98,6 +98,8 @@ K-Means 聚类迭代过程演示（36 个样本, K=3, 初始化=kmeans++）
 ========================================================================
 ```
 
+> 更多演示参数（K、初始化策略、随机种子、收敛阈值、停顿时间等）可运行 `python src/demo.py --help` 查看。
+
 ---
 
 ## 项目结构
@@ -116,9 +118,10 @@ kmeans-visualizer/
 ├── tests/
 │   └── test_core.py                   # 核心逻辑单元测试（16 个用例）
 └── docs/
+    ├── 课堂演示提纲.md                 # 演示流程、参数对比与常见提问
     └── images/
         ├── kmeans_flowchart.png       # 算法流程图
-        └── app_screenshot.png         # 界面示意图
+        └── app_screenshot.png         # 程序实际运行截图
 ```
 
 ---
