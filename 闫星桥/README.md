@@ -111,6 +111,7 @@ kmeans-visualizer/
 ├── Project_Requirements_and_Design.md # 需求与设计文档（含审核修改记录）
 ├── AI_Prompts_Log.md                  # AI 结对编程过程记录
 ├── 组员任务与所需文件对应关系.xlsx      # 全组统筹映射表（组长维护）
+├── 项目组内评分表.xlsx                  # 组内互评评分表（组长汇总，含 5 人各项得分）
 ├── LICENSE                            # MIT 开源协议全文
 ├── .gitignore                         # Git 忽略规则
 ├── src/
@@ -120,11 +121,11 @@ kmeans-visualizer/
 │   └── demo.py                        # 命令行演示脚本
 ├── tests/
 │   └── test_core.py                   # 核心逻辑单元测试（16 个用例）
-└── docs/
-    ├── 课堂演示提纲.md                 # 演示流程、参数对比与常见提问
-    └── images/
-        ├── kmeans_flowchart.png       # 算法流程图
-        └── app_screenshot.png         # 程序实际运行截图
+├── docs/
+│   ├── 课堂演示提纲.md                 # 演示流程、参数对比与常见提问
+│   └── images/
+│       ├── kmeans_flowchart.png       # 算法流程图
+│       └── app_screenshot.png         # 程序实际运行截图
 └── 闫星桥/ 李尚融/ 王喻鑫/ 斯建东/ 张轩语/
     ├── 个人任务说明.md                 # 本人的任务、交付文件与对应分支
     └── 本人交付文件的归档副本（与根目录同名文件保持一致，便于按成员核对贡献）
@@ -182,12 +183,13 @@ Copyright (c) 2026 K-Means Visualization Team（闫星桥、李尚融、王喻�
 
 ### 分支与 Pull Request 记录
 
-**在 GitHub 上真实走过 Pull Request 流程的有 2 个 PR**（可在仓库 `Pull requests` 页面查看）：
+**在 GitHub 上真实走过 Pull Request 流程的有 3 个 PR**（可在仓库 `Pull requests` 页面查看）：
 
 | PR | 来源分支 → 目标分支 | 负责人 | 主要内容 | 状态 |
 | :--- | :--- | :--- | :--- | :--- |
 | #1 | `tale19935/docs/ai-log`（张轩语 fork）→ `main` | 张轩语 | 修复命令行演示（ASCII 进度条 + argparse 参数校验）、补充 AI 过程记录与高清配图、新增课堂演示提纲 | 已合并（合并提交 `17115ab`） |
-| #2 | `docs/submission-polish` → `main` | 闫星桥 | 补齐 `LICENSE`、README 记录对齐真实提交、刷新成员归档副本与提交说明 | 已合并 |
+| #2 | `docs/submission-polish` → `main` | 闫星桥 | 补齐 `LICENSE`、README 记录对齐真实提交、刷新成员归档副本与提交说明 | 已合并（合并提交 `f122ac1`） |
+| #3 | `chore/add-grading-sheet` → `main` | 闫星桥 | 新增《项目组内评分表.xlsx》，同步 README / SUBMISSION 文件清单 | 已合并（合并提交 `92f5672`） |
 
 **5 个成员分支的合并方式**：`docs/feature-proposal`、`feature/core-algorithm`、`feature/ui`、`docs/readme`、`docs/ai-log` 五个成员分支由组长在本地以 `--no-ff` 合并提交（提交信息写作 `Merge pull request #N from <branch>`）合入 `main`，对应历史节点见下方哈希表。这 5 次合并没有生成 GitHub 的 PR 页面，**PR 页面记录以上表 #1、#2 为准**。
 
